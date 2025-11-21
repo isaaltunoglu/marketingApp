@@ -1,6 +1,5 @@
 import sys
-
-
+from PyQt5.QtWidgets import QApplication, QWidget
 
 
 
@@ -10,9 +9,10 @@ class appFunc():
         self.ai_image = []
 
 
-    def import_image():
+    def import_image(liste):
         print("3 fotoğraf yüklenmeli")
-        basic_image = [input(f"{i}. fotoğrafın dosya yolu") for i in range(1,4)]
+        for i in liste:
+
 
 
     
