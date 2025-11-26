@@ -19,9 +19,12 @@ class MainWindow(QMainWindow):
         self.setCentralWidget(button)
 
 
+
 app = QApplication(sys.argv)
 
 window = MainWindow()
+
+window.tit
 window.show()
 
 app.exec()
